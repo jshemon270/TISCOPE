@@ -269,7 +269,7 @@ This provides a complementary measure of spatial organization alongside the pair
 
 ## 14. Patch Morphological, Spatial, and Textural Analysis
 
-Following the output from our ABMIL model, I was curious what lies within these patches the are more or less predictive toward certain tumor grades. I therefore extracted the spatial, textural, and morphological information within these regions, and performed various analyses. The notebooks go through my extraction and analysis in complete. I also cross-referenced this with the original embeddings to make sure that the information present in my extractions were present in the model embeddings, proving that resolution/information was not lost within these steps. 
+Following the output from our ABMIL model, I was curious what lies within the patches that are more or less predictive toward certain tumor grades. To decipher this, I extracted the spatial, textural, and morphological information within these regions, and performed various analyses. The notebooks go through my extraction and analysis in complete. I also cross-referenced this with the original embeddings to make sure that the information present in my extractions were present in the model embeddings, proving that resolution/information was not lost within these steps. 
 
 ## References
 
