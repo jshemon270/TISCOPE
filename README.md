@@ -2,6 +2,8 @@
 
 TISCOPE is a computational pipeline for cell segmentation, cellular feature extraction, biomarker characterization, spatial analysis, and TNM stage prediction from cyclic immunofluorescence (cycIF) images.
 
+The pipeline moves from preprocessing, through data analysis complemented with a deep learning ABMIL pipeline (uni-pipelin). The patches extracted in this ABMIL model were then passed along for further analysis (patch_analysis).
+
 <img width="776" height="854" alt="image" src="https://github.com/user-attachments/assets/b39aaf9f-229e-440e-b1f2-e462d93173c3" />
 
 
@@ -265,6 +267,9 @@ This provides a complementary measure of spatial organization alongside the pair
 
 <!-- Add the specific implementation, statistical testing, and output figures here. -->
 
+## 14. Patch Morphological, Spatial, and Textural Analysis
+
+Following the output from our ABMIL model, I was curious what lies within these patches the are more or less predictive toward certain tumor grades. I therefore extracted the spatial, textural, and morphological information within these regions, and performed various analyses. The notebooks go through my extraction and analysis in complete. I also cross-referenced this with the original embeddings to make sure that the information present in my extractions were present in the model embeddings, proving that resolution/information was not lost within these steps. 
 ---
 
 ## References
